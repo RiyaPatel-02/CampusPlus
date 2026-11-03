@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+uploads/complaints/*
+!uploads/complaints/.gitkeep

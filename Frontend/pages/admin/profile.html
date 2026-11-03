@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Profile | CampusPlus</title>
+
+    <!-- Admin Dashboard CSS ONLY -->
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/portal.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- =========================
+         ADMIN SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="admin-logo">
+                <i class="fa-solid fa-building-columns"></i>
+                <span>CampusPlus</span>
+            </div>
+
+            <span class="admin-portal-text">
+                Admin Portal
+            </span>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-house"></i>
+                </span>
+
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="complaints.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                </span>
+
+                <span>Complaints</span>
+
+            </a>
+
+
+            <a href="announcements.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-bullhorn"></i>
+                </span>
+
+                <span>Announcements</span>
+
+            </a>
+
+
+            <a href="campus-directory.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                </span>
+
+                <span>Campus Directory</span>
+
+            </a>
+
+
+            <a href="system-status.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </span>
+
+                <span>System Status</span>
+
+            </a>
+
+                    <a href="profile.html" class="nav-item active">
+                <span class="nav-icon">
+                    <i class="fa-solid fa-user"></i>
+                </span>
+                <span>Profile</span>
+            </a>
+
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-bottom">
+
+            <a href="../../index.html"
+               class="nav-item logout-btn">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </span>
+
+                <span>Logout</span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MOBILE OVERLAY -->
+
+    <div class="sidebar-overlay"
+         id="sidebarOverlay">
+    </div>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOPBAR -->
+
+        <header class="dashboard-topbar">
+
+            <button class="menu-button"
+                    id="menuButton"
+                    type="button"
+                    aria-label="Open menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+            <div class="topbar-title">
+
+                <h2>My Profile</h2>
+
+                <p>CampusPlus Administration</p>
+
+            </div>
+
+
+            <div class="student-profile">
+
+                <div class="profile-avatar admin-avatar">
+                    A
+                </div>
+
+                <div class="profile-info">
+
+                    <strong>Admin</strong>
+
+                    <span>Administrator</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================
+             DASHBOARD CONTENT
+        ========================== -->
+
+        <section class="dashboard-content">
+
+                <div class="pp-profile-head">
+                    <div class="pp-avatar" id="profileAvatar">A</div>
+                    <div>
+                        <h1 id="profileName">—</h1>
+                        <p id="profileSub"></p>
+                    </div>
+                </div>
+
+                <div class="pp-stats" style="grid-template-columns:repeat(2,minmax(0,1fr));">
+                    <div class="pp-stat"><span>Registered Students</span><strong id="statStudents">0</strong></div>
+                    <div class="pp-stat"><span>Announcements Posted</span><strong id="statAnnouncements">0</strong></div>
+                </div>
+
+                <div class="pp-two">
+                    <div class="pp-card">
+                        <h2>Administrator Information</h2>
+                        <p class="pp-sub">Your CampusPlus admin account</p>
+                        <div class="pp-info">
+                            <div><span>Email</span><strong id="infoEmail">—</strong></div><div><span>Role</span><strong id="infoRole">—</strong></div><div><span>Admin Since</span><strong id="infoSince">—</strong></div>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;flex-direction:column;gap:20px;">
+                        <div class="pp-card">
+                            <h2>Display Name</h2>
+                            <p class="pp-sub">Shown in the top bar</p>
+                            <form id="detailsForm" class="pp-form">
+                                <div class="pp-field"><label for="editName">Full Name</label>
+                                    <input type="text" id="editName" maxlength="100" required></div>
+                                <button class="pp-btn" type="submit">Save Changes</button>
+                            </form>
+                        </div>
+                        
+                        <div class="pp-card">
+                            <h2>Change Password</h2>
+                            <p class="pp-sub">Use at least 6 characters</p>
+                            <form id="passwordForm" class="pp-form">
+                                <div class="pp-field"><label for="currentPassword">Current Password</label>
+                                    <input type="password" id="currentPassword" required></div>
+                                <div class="pp-field"><label for="newPassword">New Password</label>
+                                    <input type="password" id="newPassword" minlength="6" required></div>
+                                <div class="pp-field"><label for="confirmPassword">Confirm New Password</label>
+                                    <input type="password" id="confirmPassword" minlength="6" required></div>
+                                <button class="pp-btn" type="submit">Update Password</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+</section>
+
+    </main>
+
+</div>
+
+
+<script src="../../js/api.js"></script>
+<script src="../../js/main.js"></script>
+<script src="../../js/dashboard.js"></script>
+    <script src="../../js/profile.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,498 @@
+/* =====================================================
+   CAMPUSPLUS - ADMIN ANNOUNCEMENTS
+   Standalone CSS
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #f4f7fb;
+    color: #27364a;
+    font-family: "Roboto", sans-serif;
+}
+
+.announcement-header {
+    height: 72px;
+    background: #123b63;
+}
+
+.header-inner {
+    width: 92%;
+    max-width: 1250px;
+    height: 100%;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.brand h2 {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+}
+
+.brand span {
+    color: #dbe7f3;
+    font-size: 12px;
+}
+
+.back-link {
+    color: white;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+}
+
+.announcement-page {
+    width: 92%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 38px 0 50px;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.heading-label {
+    color: #1f6f9f;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.page-heading h1 {
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 29px;
+    margin: 4px 0;
+}
+
+.page-heading p:last-child {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.add-button {
+    padding: 11px 18px;
+
+    background: #123b63;
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.add-button:hover {
+    background: #0d2f4f;
+}
+
+.search-section {
+    margin-bottom: 18px;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    height: 48px;
+
+    padding: 0 45px;
+
+    background: white;
+
+    border: 1px solid #d5dde7;
+    border-radius: 8px;
+
+    outline: none;
+
+    font-family: "Roboto", sans-serif;
+}
+
+.search-icon {
+    position: absolute;
+    left: 16px;
+    top: 13px;
+
+    color: #6b7280;
+    font-size: 20px;
+}
+
+.clear-search {
+    position: absolute;
+    right: 14px;
+    top: 11px;
+
+    background: none;
+    font-size: 20px;
+    color: #6b7280;
+}
+
+.announcement-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 25px;
+}
+
+.announcement-filter {
+    padding: 9px 15px;
+
+    background: white;
+
+    border: 1px solid #d5dde7;
+    border-radius: 7px;
+
+    color: #5f6b7a;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.announcement-filter.active {
+    background: #123b63;
+    color: white;
+    border-color: #123b63;
+}
+
+.announcements-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.announcement-card {
+    display: flex;
+    gap: 18px;
+
+    padding: 22px;
+
+    background: white;
+
+    border: 1px solid #e1e7ef;
+    border-radius: 11px;
+
+    box-shadow: 0 5px 18px rgba(18, 59, 99, 0.05);
+}
+
+.announcement-icon {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+}
+
+.announcement-icon.important {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.announcement-icon.maintenance {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.announcement-icon.update {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.announcement-icon.resolved {
+    background: #ecfdf5;
+    color: #15803d;
+}
+
+.announcement-content {
+    flex: 1;
+}
+
+.announcement-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.category {
+    display: block;
+    margin-bottom: 4px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.category.important {
+    color: #b91c1c;
+}
+
+.category.maintenance {
+    color: #c2410c;
+}
+
+.category.update {
+    color: #2563eb;
+}
+
+.category.resolved {
+    color: #15803d;
+}
+
+.announcement-card h3 {
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+}
+
+.announcement-date {
+    color: #7b8794;
+    font-size: 11px;
+}
+
+.announcement-content > p {
+    margin-top: 10px;
+    color: #5f6b7a;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ================= ADMIN ACTIONS ================= */
+
+.announcement-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.edit-btn,
+.delete-btn {
+    padding: 7px 13px;
+
+    border-radius: 6px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: #edf4ff;
+    color: #2563eb;
+}
+
+.delete-btn {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.edit-btn:hover {
+    background: #dbeafe;
+}
+
+.delete-btn:hover {
+    background: #fee2e2;
+}
+
+.no-announcements {
+    display: none;
+    text-align: center;
+
+    padding: 45px 20px;
+
+    background: white;
+
+    border: 1px solid #e1e7ef;
+    border-radius: 11px;
+}
+
+.no-icon {
+    margin: auto auto 12px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #edf2f7;
+    color: #123b63;
+}
+
+.no-announcements h3 {
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+}
+
+.no-announcements p {
+    margin-top: 5px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.announcement-footer {
+    padding: 20px;
+
+    background: #123b63;
+
+    text-align: center;
+
+    color: #dbe7f3;
+    font-size: 12px;
+}
+
+@media (max-width: 700px) {
+
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .announcement-top {
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .announcement-card {
+        padding: 17px;
+    }
+
+}
+
+/* ================= ADD / EDIT POPUP ================= */
+
+.ann-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(18, 59, 99, 0.45);
+}
+
+.ann-modal.open {
+    display: flex;
+}
+
+.ann-modal-box {
+    width: 100%;
+    max-width: 520px;
+    padding: 28px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 20px 50px rgba(18, 59, 99, 0.25);
+}
+
+.ann-modal-box h2 {
+    margin-bottom: 18px;
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+}
+
+.ann-modal-box label {
+    display: block;
+    margin: 14px 0 6px;
+    color: #27364a;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ann-modal-box input,
+.ann-modal-box select,
+.ann-modal-box textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    color: #1f2937;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+}
+
+.ann-modal-box textarea {
+    resize: vertical;
+}
+
+.ann-modal-box input:focus,
+.ann-modal-box select:focus,
+.ann-modal-box textarea:focus {
+    border-color: #1f6f9f;
+}
+
+.ann-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.ann-cancel,
+.ann-save {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ann-cancel {
+    background: #edf2f7;
+    color: #5f6b7a;
+}
+
+.ann-save {
+    background: #123b63;
+    color: #ffffff;
+}
+
+.ann-save:hover {
+    background: #0d2f4f;
+}

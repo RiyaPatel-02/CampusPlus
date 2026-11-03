@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Announcements | CampusPlus</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Admin Announcement CSS ONLY -->
+    <link rel="stylesheet" href="../../css/admin-announcements.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="announcement-header">
+
+        <div class="header-inner">
+
+            <div class="brand">
+
+                <h2>CampusPlus</h2>
+
+                <span>Admin Portal</span>
+
+            </div>
+
+            <a href="dashboard.html" class="back-link">
+                ← Dashboard
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="announcement-page">
+
+        <!-- PAGE HEADING -->
+
+        <section class="page-heading">
+
+            <div>
+
+                <p class="heading-label">
+                    ADMINISTRATION
+                </p>
+
+                <h1>Manage Announcements</h1>
+
+                <p>
+                    Create, update and manage campus announcements.
+                </p>
+
+            </div>
+
+            <button
+                type="button"
+                class="add-button"
+                id="addAnnouncementBtn"
+            >
+                + Add Announcement
+            </button>
+
+        </section>
+
+
+        <!-- ================= SEARCH ================= -->
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="announcementSearch"
+                    placeholder="Search announcements..."
+                >
+
+                <button
+                    type="button"
+                    id="clearAnnouncementSearch"
+                    class="clear-search"
+                >
+                    ×
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FILTERS ================= -->
+
+        <section class="announcement-filters">
+
+            <button
+                class="announcement-filter active"
+                data-filter="all"
+            >
+                All
+            </button>
+
+            <button
+                class="announcement-filter"
+                data-filter="complaint-update"
+            >
+                Complaint Updates
+            </button>
+
+            <button
+                class="announcement-filter"
+                data-filter="maintenance"
+            >
+                Maintenance
+            </button>
+
+            <button
+                class="announcement-filter"
+                data-filter="important"
+            >
+                Important
+            </button>
+
+        </section>
+
+
+        <!-- ================= LIST ================= -->
+
+        <section
+            class="announcements-list"
+            id="announcementsList"
+        >
+
+            <!-- ANNOUNCEMENT 1 -->
+
+            <article
+                class="announcement-card"
+                data-category="important"
+            >
+
+                <div class="announcement-icon important">
+                    !
+                </div>
+
+                <div class="announcement-content">
+
+                    <div class="announcement-top">
+
+                        <div>
+
+                            <span class="category important">
+                                Important
+                            </span>
+
+                            <h3>
+                                Complaint Resolution Update
+                            </h3>
+
+                        </div>
+
+                        <span class="announcement-date">
+                            10 September 2026
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Students are requested to check the status of their
+                        submitted complaints. Recently resolved complaints
+                        have been updated in the complaint system.
+                    </p>
+
+
+                    <!-- ADMIN ACTIONS -->
+
+                    <div class="announcement-actions">
+
+                        <button
+                            class="edit-btn"
+                            type="button"
+                            onclick="editAnnouncement(this)"
+                        >
+                            Edit
+                        </button>
+
+                        <button
+                            class="delete-btn"
+                            type="button"
+                            onclick="deleteAnnouncement(this)"
+                        >
+                            Delete
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ANNOUNCEMENT 2 -->
+
+            <article
+                class="announcement-card"
+                data-category="maintenance"
+            >
+
+                <div class="announcement-icon maintenance">
+                    ⚙
+                </div>
+
+                <div class="announcement-content">
+
+                    <div class="announcement-top">
+
+                        <div>
+
+                            <span class="category maintenance">
+                                Maintenance
+                            </span>
+
+                            <h3>
+                                Water Supply Complaint Update
+                            </h3>
+
+                        </div>
+
+                        <span class="announcement-date">
+                            08 September 2026
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Maintenance work is currently in progress regarding
+                        water supply complaints reported on the campus.
+                    </p>
+
+                    <div class="announcement-actions">
+
+                        <button
+                            class="edit-btn"
+                            type="button"
+                            onclick="editAnnouncement(this)"
+                        >
+                            Edit
+                        </button>
+
+                        <button
+                            class="delete-btn"
+                            type="button"
+                            onclick="deleteAnnouncement(this)"
+                        >
+                            Delete
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ANNOUNCEMENT 3 -->
+
+            <article
+                class="announcement-card"
+                data-category="complaint-update"
+            >
+
+                <div class="announcement-icon update">
+                    ↻
+                </div>
+
+                <div class="announcement-content">
+
+                    <div class="announcement-top">
+
+                        <div>
+
+                            <span class="category update">
+                                Complaint Update
+                            </span>
+
+                            <h3>
+                                Complaint Processing Time
+                            </h3>
+
+                        </div>
+
+                        <span class="announcement-date">
+                            05 September 2026
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Some complaints may require additional processing time
+                        depending on the type of issue and availability of
+                        maintenance staff.
+                    </p>
+
+                    <div class="announcement-actions">
+
+                        <button
+                            class="edit-btn"
+                            type="button"
+                            onclick="editAnnouncement(this)"
+                        >
+                            Edit
+                        </button>
+
+                        <button
+                            class="delete-btn"
+                            type="button"
+                            onclick="deleteAnnouncement(this)"
+                        >
+                            Delete
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ANNOUNCEMENT 4 -->
+
+            <article
+                class="announcement-card"
+                data-category="complaint-update"
+            >
+
+                <div class="announcement-icon resolved">
+                    ✓
+                </div>
+
+                <div class="announcement-content">
+
+                    <div class="announcement-top">
+
+                        <div>
+
+                            <span class="category resolved">
+                                Resolved
+                            </span>
+
+                            <h3>
+                                Classroom Facility Complaints Resolved
+                            </h3>
+
+                        </div>
+
+                        <span class="announcement-date">
+                            02 September 2026
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Reported classroom facility complaints have been
+                        reviewed and the required maintenance work has
+                        been completed.
+                    </p>
+
+                    <div class="announcement-actions">
+
+                        <button
+                            class="edit-btn"
+                            type="button"
+                            onclick="editAnnouncement(this)"
+                        >
+                            Edit
+                        </button>
+
+                        <button
+                            class="delete-btn"
+                            type="button"
+                            onclick="deleteAnnouncement(this)"
+                        >
+                            Delete
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- NO RESULTS -->
+
+        <section
+            class="no-announcements"
+            id="noAnnouncements"
+        >
+
+            <div class="no-icon">
+                !
+            </div>
+
+            <h3>No announcements found</h3>
+
+            <p>
+                Try another keyword or category.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="announcement-footer">
+
+        <p>
+            © 2026 CampusPlus. Smart Campus Management System.
+        </p>
+
+    </footer>
+
+
+    <script src="../../js/api.js"></script>
+    <script src="../../js/admin-announcements.js"></script>
+
+</body>
+
+</html>

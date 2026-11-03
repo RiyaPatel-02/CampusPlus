@@ -1,0 +1,31 @@
+-- =====================================================================
+--  CampusPlus 2.0 - STUDENT RECORDS  (EMPTY - OPTIONAL FILE)
+--
+--  Students now register on their own (ID-card PRN check + email OTP), so
+--  NOTHING has to be inserted here. The 'students' table fills automatically.
+--  Use this file only if you want to pre-load students yourself.
+--
+--  HOW TO FILL IT (choose one):
+--
+--  A) Add rows below (remove the "-- " at the start of the lines), then run
+--         mysql -u root -p campusplus < student_records.sql
+--
+--  B) Import a CSV file (recommended for many students):
+--         cd Backend
+--         python -m scripts.import_students ../Database/students_template.csv
+--
+--  Department codes you can use:
+--     CE, CSE-DS, AIDS, ME, CIVIL, EE, ENTC, IT, AIML, ASH
+--
+--  Leave password_hash and is_registered alone - CampusPlus fills them
+--  when the student completes registration + OTP verification.
+-- =====================================================================
+
+-- USE campusplus;
+
+-- INSERT INTO students (prn, name, email, mobile, roll_number, department_id, year_of_study, division)
+-- VALUES
+-- ('PRN-OF-STUDENT-1', 'Full Name', 'student1@college.edu', '9XXXXXXXXX', 1,
+--   (SELECT id FROM departments WHERE code = 'CSE-DS'), 'second', 'A'),
+-- ('PRN-OF-STUDENT-2', 'Full Name', 'student2@college.edu', '9XXXXXXXXX', 2,
+--   (SELECT id FROM departments WHERE code = 'CSE-DS'), 'second', 'A');

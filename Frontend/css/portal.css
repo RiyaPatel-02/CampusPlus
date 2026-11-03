@@ -1,0 +1,484 @@
+/* =========================================================
+   CampusPlus 2.0 - shared styles for Campus Directory,
+   Profile and System Status pages
+   (same colours and fonts as the dashboard)
+   ========================================================= */
+
+.pp-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.pp-search {
+    flex: 1 1 260px;
+    position: relative;
+}
+
+.pp-search input,
+.pp-select,
+.pp-field input,
+.pp-field select {
+    width: 100%;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid #d5dde7;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    color: #27364a;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+}
+
+.pp-select {
+    width: auto;
+    min-width: 190px;
+}
+
+.pp-search input:focus,
+.pp-select:focus,
+.pp-field input:focus,
+.pp-field select:focus {
+    border-color: #1f6f9f;
+    box-shadow: 0 0 0 3px rgba(31, 111, 159, 0.08);
+}
+
+.pp-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.pp-chip {
+    padding: 9px 15px;
+    border: 1px solid #d5dde7;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #5f6b7a;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.pp-chip:hover {
+    border-color: #123b63;
+    color: #123b63;
+}
+
+.pp-chip.active {
+    background: #123b63;
+    border-color: #123b63;
+    color: #ffffff;
+}
+
+.pp-count {
+    margin-bottom: 14px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.pp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 11px 19px;
+    border: none;
+    border-radius: 7px;
+    background: #123b63;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.pp-btn:hover {
+    background: #0d2f4f;
+}
+
+.pp-btn.light {
+    background: #edf2f7;
+    color: #5f6b7a;
+}
+
+.pp-btn.light:hover {
+    background: #e2e8f0;
+}
+
+.pp-btn.small {
+    padding: 7px 13px;
+    font-size: 11px;
+}
+
+.pp-btn.danger {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.pp-btn.danger:hover {
+    background: #fee2e2;
+}
+
+/* ---------- location cards ---------- */
+
+.pp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.pp-card {
+    padding: 20px;
+    border: 1px solid #e1e7ef;
+    border-radius: 11px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(18, 59, 99, 0.05);
+}
+
+.loc-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.loc-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(18, 59, 99, 0.09);
+}
+
+.loc-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.pp-badge {
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.pp-badge.lab { background: #e8f0f8; color: #1f6f9f; }
+.pp-badge.classroom { background: #e8f5ed; color: #26734d; }
+.pp-badge.other { background: #fff4df; color: #996515; }
+
+.loc-dept {
+    color: #7b8794;
+    font-size: 12px;
+}
+
+.loc-card h3 {
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.loc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+}
+
+.loc-meta li {
+    padding: 4px 9px;
+    border-radius: 5px;
+    background: #f4f7fb;
+    color: #5f6b7a;
+    font-size: 12px;
+}
+
+.loc-desc {
+    color: #6b7280;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.loc-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 6px;
+}
+
+.pp-link {
+    margin-top: auto;
+    color: #1f6f9f;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pp-link:hover {
+    text-decoration: underline;
+}
+
+.pp-empty {
+    grid-column: 1 / -1;
+    padding: 50px 20px;
+    text-align: center;
+    color: #7b8794;
+    font-size: 14px;
+}
+
+/* ---------- profile ---------- */
+
+.pp-profile-head {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 26px;
+    margin-bottom: 20px;
+    border: 1px solid #e1e7ef;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(18, 59, 99, 0.05);
+}
+
+.pp-avatar {
+    flex-shrink: 0;
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #123b63;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.pp-profile-head h1 {
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.pp-profile-head p {
+    margin-top: 4px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.pp-two {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.pp-card h2 {
+    margin-bottom: 4px;
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.pp-card .pp-sub {
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #edf0f4;
+    color: #7b8794;
+    font-size: 12px;
+}
+
+.pp-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 20px;
+}
+
+.pp-info div span {
+    display: block;
+    margin-bottom: 3px;
+    color: #7b8794;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.pp-info div strong {
+    color: #27364a;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.pp-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.pp-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #27364a;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pp-hint {
+    margin-top: 4px;
+    color: #7b8794;
+    font-size: 11px;
+}
+
+.pp-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.pp-stat {
+    padding: 16px;
+    border: 1px solid #e1e7ef;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.pp-stat span {
+    display: block;
+    color: #7b8794;
+    font-size: 12px;
+}
+
+.pp-stat strong {
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* ---------- system status ---------- */
+
+.pp-banner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    border-radius: 11px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.pp-banner.ok { background: #e8f5ed; color: #26734d; }
+.pp-banner.warn { background: #fff4df; color: #996515; }
+.pp-banner.bad { background: #fdecea; color: #b42318; }
+
+.pp-service {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pp-service-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.pp-service h3 {
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.pp-pill {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.pp-pill.Operational { background: #e8f5ed; color: #26734d; }
+.pp-pill.Maintenance { background: #fff4df; color: #996515; }
+.pp-pill.Unavailable { background: #fdecea; color: #b42318; }
+
+.pp-updated {
+    color: #7b8794;
+    font-size: 11px;
+}
+
+/* ---------- popup ---------- */
+
+.pp-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(18, 59, 99, 0.45);
+}
+
+.pp-modal.open { display: flex; }
+
+.pp-modal-box {
+    width: 100%;
+    max-width: 520px;
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 26px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 20px 50px rgba(18, 59, 99, 0.25);
+}
+
+.pp-modal-box h2 {
+    margin-bottom: 18px;
+    color: #123b63;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+}
+
+.pp-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+@media (max-width: 900px) {
+    .pp-two { grid-template-columns: 1fr; }
+    .pp-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+    .pp-info { grid-template-columns: 1fr; }
+    .pp-profile-head { flex-direction: column; text-align: center; }
+    .pp-select { width: 100%; }
+}
+
+.dashboard-content button.btn-primary {
+    border: none;
+    cursor: pointer;
+}

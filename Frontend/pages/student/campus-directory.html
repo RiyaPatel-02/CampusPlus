@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Directory | CampusPlus</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/portal.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>CampusPlus</h2>
+                <span>Student Portal</span>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="nav-item">
+                    <span class="nav-icon">⌂</span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="complaints.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Complaints</span>
+                </a>
+
+                <a href="campus-directory.html" class="nav-item active">
+                    <span class="nav-icon">⌖</span>
+                    <span>Campus Directory</span>
+                </a>
+
+                <a href="announcements.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Announcements</span>
+                </a>
+
+                <a href="profile.html" class="nav-item">
+                    <span class="nav-icon">◯</span>
+                    <span>Profile</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="../../index.html" class="nav-item logout-btn">
+                    <span class="nav-icon">↪</span>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Mobile Overlay -->
+
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+        <!-- Main Content -->
+
+        <main class="dashboard-main">
+
+            <!-- Top Bar -->
+
+            <header class="dashboard-topbar">
+
+                <button class="menu-button" id="menuButton">
+                    ☰
+                </button>
+
+                <div class="topbar-title">
+                    <h2>Campus Directory</h2>
+                    <p>Student Portal</p>
+                </div>
+
+                <div class="student-profile">
+
+                    <div class="profile-avatar">
+                        S
+                    </div>
+
+                    <div class="profile-info">
+                        <strong>Student</strong>
+                        <span>Student</span>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- Dashboard Content -->
+
+            <section class="dashboard-content">
+
+                <div class="welcome-section">
+                    <div>
+                        <p class="welcome-label">Campus Directory</p>
+                        <h1>Find Labs, Classrooms &amp; Places</h1>
+                        <p>Browse every location on campus. Found a problem? Report it in one click.</p>
+                    </div>
+                    <a href="submit-complaint.html" class="btn-primary">Submit Complaint</a>
+                </div>
+
+                <div class="pp-toolbar">
+                    <div class="pp-search">
+                        <input type="text" id="locationSearch" placeholder="Search by name, department, building or floor..." autocomplete="off">
+                    </div>
+                    <select id="departmentFilter" class="pp-select">
+                        <option value="">All Departments</option>
+                    </select>
+                </div>
+
+                <div class="pp-chips">
+                    <button class="pp-chip active" data-type="ALL" type="button">All</button>
+                    <button class="pp-chip" data-type="LAB" type="button">Labs</button>
+                    <button class="pp-chip" data-type="CLASSROOM" type="button">Classrooms</button>
+                    <button class="pp-chip" data-type="OTHER" type="button">Other Places</button>
+                </div>
+
+                <p class="pp-count" id="locationCount"></p>
+
+                <div class="pp-grid" id="locationGrid"></div>
+
+
+</section>
+
+        </main>
+
+    </div>
+
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/api.js"></script>
+<script src="../../js/dashboard.js"></script>
+    <script src="../../js/directory.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,12 @@
+# Python virtual environments
+Backend/venv312/
+Backend/venv/
+Backend/.venv/
+
+Backend/.env
+__pycache__/
+*.pyc
+
+.env
+.env.*
+!.env.example

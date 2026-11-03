@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | CampusPlus</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/portal.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>CampusPlus</h2>
+                <span>Student Portal</span>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="nav-item">
+                    <span class="nav-icon">⌂</span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="complaints.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Complaints</span>
+                </a>
+
+                <a href="campus-directory.html" class="nav-item">
+                    <span class="nav-icon">⌖</span>
+                    <span>Campus Directory</span>
+                </a>
+
+                <a href="announcements.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Announcements</span>
+                </a>
+
+                <a href="profile.html" class="nav-item active">
+                    <span class="nav-icon">◯</span>
+                    <span>Profile</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="../../index.html" class="nav-item logout-btn">
+                    <span class="nav-icon">↪</span>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Mobile Overlay -->
+
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+        <!-- Main Content -->
+
+        <main class="dashboard-main">
+
+            <!-- Top Bar -->
+
+            <header class="dashboard-topbar">
+
+                <button class="menu-button" id="menuButton">
+                    ☰
+                </button>
+
+                <div class="topbar-title">
+                    <h2>My Profile</h2>
+                    <p>Student Portal</p>
+                </div>
+
+                <div class="student-profile">
+
+                    <div class="profile-avatar">
+                        S
+                    </div>
+
+                    <div class="profile-info">
+                        <strong>Student</strong>
+                        <span>Student</span>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- Dashboard Content -->
+
+            <section class="dashboard-content">
+
+                <div class="pp-profile-head">
+                    <div class="pp-avatar" id="profileAvatar">S</div>
+                    <div>
+                        <h1 id="profileName">—</h1>
+                        <p id="profileSub"></p>
+                    </div>
+                </div>
+
+                <div class="pp-stats">
+                    <div class="pp-stat"><span>Total Complaints</span><strong id="statTotal">0</strong></div>
+                    <div class="pp-stat"><span>Pending</span><strong id="statPending">0</strong></div>
+                    <div class="pp-stat"><span>In Progress</span><strong id="statProgress">0</strong></div>
+                    <div class="pp-stat"><span>Resolved</span><strong id="statResolved">0</strong></div>
+                </div>
+
+                <div class="pp-two">
+                    <div class="pp-card">
+                        <h2>Student Information</h2>
+                        <p class="pp-sub">Verified from the official college records</p>
+                        <div class="pp-info">
+                            <div><span>PRN</span><strong id="infoPrn">—</strong></div><div><span>College Email</span><strong id="infoEmail">—</strong></div><div><span>Department</span><strong id="infoDepartment">—</strong></div><div><span>Year</span><strong id="infoYear">—</strong></div><div><span>Division</span><strong id="infoDivision">—</strong></div><div><span>Roll Number</span><strong id="infoRoll">—</strong></div><div><span>Mobile</span><strong id="infoMobile">—</strong></div><div><span>Registered On</span><strong id="infoSince">—</strong></div>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;flex-direction:column;gap:20px;">
+                        <div class="pp-card">
+                            <h2>Contact Details</h2>
+                            <p class="pp-sub">Only your mobile number can be changed</p>
+                            <form id="detailsForm" class="pp-form">
+                                <div class="pp-field"><label for="editMobile">Mobile Number</label>
+                                    <input type="tel" id="editMobile" maxlength="10" pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                                    <p class="pp-hint">Name, PRN, email and department come from the college record.</p></div>
+                                <button class="pp-btn" type="submit">Save Changes</button>
+                            </form>
+                        </div>
+                        
+                        <div class="pp-card">
+                            <h2>Change Password</h2>
+                            <p class="pp-sub">Use at least 6 characters</p>
+                            <form id="passwordForm" class="pp-form">
+                                <div class="pp-field"><label for="currentPassword">Current Password</label>
+                                    <input type="password" id="currentPassword" required></div>
+                                <div class="pp-field"><label for="newPassword">New Password</label>
+                                    <input type="password" id="newPassword" minlength="6" required></div>
+                                <div class="pp-field"><label for="confirmPassword">Confirm New Password</label>
+                                    <input type="password" id="confirmPassword" minlength="6" required></div>
+                                <button class="pp-btn" type="submit">Update Password</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+</section>
+
+        </main>
+
+    </div>
+
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/api.js"></script>
+<script src="../../js/dashboard.js"></script>
+    <script src="../../js/profile.js"></script>
+
+</body>
+
+</html>

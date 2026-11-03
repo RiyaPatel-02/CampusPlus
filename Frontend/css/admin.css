@@ -1,0 +1,24 @@
+/* CampusPlus - admin sidebar logo (used by the admin pages) */
+
+.dashboard-layout .admin-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.dashboard-layout .admin-portal-text {
+    display: block;
+    margin-top: 2px;
+    color: #cbdbea;
+    font-family: "Roboto", sans-serif;
+    font-size: 11px;
+}
+
+.dashboard-layout .admin-avatar {
+    background: #e8f0f8;
+    color: #123b63;
+}

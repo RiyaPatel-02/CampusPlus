@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Directory | CampusPlus</title>
+
+    <!-- Admin Dashboard CSS ONLY -->
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/portal.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- =========================
+         ADMIN SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="admin-logo">
+                <i class="fa-solid fa-building-columns"></i>
+                <span>CampusPlus</span>
+            </div>
+
+            <span class="admin-portal-text">
+                Admin Portal
+            </span>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-house"></i>
+                </span>
+
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="complaints.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                </span>
+
+                <span>Complaints</span>
+
+            </a>
+
+
+            <a href="announcements.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-bullhorn"></i>
+                </span>
+
+                <span>Announcements</span>
+
+            </a>
+
+
+            <a href="campus-directory.html"
+               class="nav-item active">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                </span>
+
+                <span>Campus Directory</span>
+
+            </a>
+
+
+            <a href="system-status.html"
+               class="nav-item">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </span>
+
+                <span>System Status</span>
+
+            </a>
+
+                    <a href="profile.html" class="nav-item">
+                <span class="nav-icon">
+                    <i class="fa-solid fa-user"></i>
+                </span>
+                <span>Profile</span>
+            </a>
+
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-bottom">
+
+            <a href="../../index.html"
+               class="nav-item logout-btn">
+
+                <span class="nav-icon">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </span>
+
+                <span>Logout</span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MOBILE OVERLAY -->
+
+    <div class="sidebar-overlay"
+         id="sidebarOverlay">
+    </div>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOPBAR -->
+
+        <header class="dashboard-topbar">
+
+            <button class="menu-button"
+                    id="menuButton"
+                    type="button"
+                    aria-label="Open menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+            <div class="topbar-title">
+
+                <h2>Campus Directory</h2>
+
+                <p>CampusPlus Administration</p>
+
+            </div>
+
+
+            <div class="student-profile">
+
+                <div class="profile-avatar admin-avatar">
+                    A
+                </div>
+
+                <div class="profile-info">
+
+                    <strong>Admin</strong>
+
+                    <span>Administrator</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================
+             DASHBOARD CONTENT
+        ========================== -->
+
+        <section class="dashboard-content">
+
+                <div class="welcome-section">
+                    <div>
+                        <p class="welcome-label">Administration</p>
+                        <h1>Manage Campus Directory</h1>
+                        <p>Add, edit or remove the labs, classrooms and places shown to students.</p>
+                    </div>
+                    <button type="button" class="btn-primary" id="addLocationBtn">+ Add Location</button>
+                </div>
+
+                <div class="pp-toolbar">
+                    <div class="pp-search">
+                        <input type="text" id="locationSearch" placeholder="Search by name, department, building or floor..." autocomplete="off">
+                    </div>
+                    <select id="departmentFilter" class="pp-select">
+                        <option value="">All Departments</option>
+                    </select>
+                </div>
+
+                <div class="pp-chips">
+                    <button class="pp-chip active" data-type="ALL" type="button">All</button>
+                    <button class="pp-chip" data-type="LAB" type="button">Labs</button>
+                    <button class="pp-chip" data-type="CLASSROOM" type="button">Classrooms</button>
+                    <button class="pp-chip" data-type="OTHER" type="button">Other Places</button>
+                </div>
+
+                <p class="pp-count" id="locationCount"></p>
+
+                <div class="pp-grid" id="locationGrid"></div>
+
+                <div class="pp-modal" id="locationModal">
+                    <div class="pp-modal-box">
+                        <h2 id="locModalTitle">Add Location</h2>
+                        <div class="pp-form">
+                            <div class="pp-field"><label for="locName">Name</label>
+                                <input type="text" id="locName" maxlength="150" placeholder="e.g. CE Lab 2"></div>
+                            <div class="pp-field"><label for="locType">Type</label>
+                                <select id="locType">
+                                    <option value="LAB">Lab</option>
+                                    <option value="CLASSROOM">Classroom</option>
+                                    <option value="OTHER">Other</option>
+                                </select></div>
+                            <div class="pp-field"><label for="locDepartment">Department</label>
+                                <input type="text" id="locDepartment" maxlength="60" placeholder="e.g. CE, EnTC, Mechanical"></div>
+                            <div class="pp-field"><label for="locBuilding">Building</label>
+                                <input type="text" id="locBuilding" maxlength="100" placeholder="e.g. Main Building"></div>
+                            <div class="pp-field"><label for="locFloor">Floor</label>
+                                <input type="text" id="locFloor" maxlength="50" placeholder="e.g. First Floor"></div>
+                            <div class="pp-field"><label for="locBlock">Block (optional)</label>
+                                <input type="text" id="locBlock" maxlength="50" placeholder="e.g. Block 23"></div>
+                            <div class="pp-field"><label for="locDescription">Description (optional)</label>
+                                <input type="text" id="locDescription" maxlength="300"></div>
+                        </div>
+                        <div class="pp-modal-actions">
+                            <button type="button" class="pp-btn light" id="locCancel">Cancel</button>
+                            <button type="button" class="pp-btn" id="locSave">Save</button>
+                        </div>
+                    </div>
+                </div>
+
+</section>
+
+    </main>
+
+</div>
+
+
+<script src="../../js/api.js"></script>
+<script src="../../js/main.js"></script>
+<script src="../../js/dashboard.js"></script>
+    <script src="../../js/directory.js"></script>
+
+</body>
+
+</html>
