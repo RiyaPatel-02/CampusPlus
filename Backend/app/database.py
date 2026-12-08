@@ -1,10 +1,21 @@
+
 from sqlalchemy import create_engine
 from sqlalchemy.engine import URL
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 from . import config
 
-# URL.create() safely handles special characters (@ # etc.) in the MySQL password
+# Use SSL only when connecting to TiDB Cloud.
+# Local MySQL continues to use the normal connection.
+connect_args = {}
+
+if config.DB_SSL:
+    connect_args = {
+        "ssl_ca": config.DB_SSL_CA,
+        "ssl_verify_cert": True,
+        "ssl_verify_identity": True,
+    }
+
 DATABASE_URL = URL.create(
     "mysql+pymysql",
     username=config.DB_USER,
@@ -15,8 +26,19 @@ DATABASE_URL = URL.create(
     query={"charset": "utf8mb4"},
 )
 
-engine = create_engine(DATABASE_URL, pool_pre_ping=True, pool_recycle=3600)
-SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+engine = create_engine(
+    DATABASE_URL,
+    connect_args=connect_args,
+    pool_pre_ping=True,
+    pool_recycle=3600,
+)
+
+SessionLocal = sessionmaker(
+    autocommit=False,
+    autoflush=False,
+    bind=engine,
+)
+
 Base = declarative_base()
 
 

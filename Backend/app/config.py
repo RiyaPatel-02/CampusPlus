@@ -14,6 +14,12 @@ DB_USER = os.getenv("DB_USER", "root")
 DB_PASSWORD = os.getenv("DB_PASSWORD", "")
 DB_NAME = os.getenv("DB_NAME", "campusplus")
 
+DB_SSL = os.getenv("DB_SSL", "false").lower() in ("1", "true", "yes")
+DB_SSL_CA = os.getenv(
+    "DB_SSL_CA",
+    str(BASE_DIR / "certs" / "tidb-ca.pem")
+)
+
 SECRET_KEY = os.getenv("SECRET_KEY", "campusplus-dev-secret-change-me")
 ACCESS_TOKEN_EXPIRE_MINUTES = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "480"))
 
@@ -32,3 +38,5 @@ OTP_MAX_ATTEMPTS = 5
 ID_CHECK_MODE = os.getenv("ID_CHECK_MODE", "ocr").lower()
 # Optional: accept only e-mails of this domain, e.g. mycollege.edu  (empty = any e-mail)
 ALLOWED_EMAIL_DOMAIN = os.getenv("ALLOWED_EMAIL_DOMAIN", "").strip().lower().lstrip("@")
+
+

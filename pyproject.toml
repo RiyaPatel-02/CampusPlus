@@ -1,0 +1,3 @@
+
+[tool.vercel]
+entrypoint = "Backend.app.main:app"

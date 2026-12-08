@@ -1,5 +1,15 @@
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Python cache and virtual environments
 __pycache__/
-*.pyc
+*.py[cod]
+venv/
+venv*/
+.venv/
+
+# Uploaded complaint files
 uploads/complaints/*
 !uploads/complaints/.gitkeep
